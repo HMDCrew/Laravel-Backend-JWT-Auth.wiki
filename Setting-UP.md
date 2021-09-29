@@ -5,7 +5,7 @@
 
     composer require laravel/passport
 
-## Edit and update: 
+## Edit user table: 
    */database/migrations/timestamp_create_users_table.php*
 
 ```php
@@ -27,7 +27,7 @@ public function up() {
     php artisan migrate
     php artisan passport:install
 
-## Edit and update:
+## Edit User model:
    */app/Models/User.php*
 
 ```php
@@ -38,7 +38,7 @@ class User extends Authenticatable {
 }
 ```
 
-## Edit and update:
+## Edit AuthServiceProvider:
    */app/Providers/AuthServiceProvider.php*
 
 ```php
@@ -59,7 +59,7 @@ class AuthServiceProvider extends ServiceProvider {
 ```
     
     
-## Edit and update:
+## Edit auth:
    */config/auth.php*
 
 ```php
@@ -97,7 +97,7 @@ return [
     php artisan make:middleware CORSMiddleware
 
 
-## Edit and update:
+## Edit CORSMiddleware:
    */app/Http/Middleware/CORSMiddleware.php*
 
 ```php
@@ -127,7 +127,7 @@ class CORSMiddleware {
 ```
    
    
-## Edit and update:
+## Edit Kernel:
    */app/Http/Kernel.php*
 
 ```php
@@ -162,7 +162,7 @@ class Kernel extends HttpKernel {
 ```
 
     
-## Edit and update:
+## Edit and update api router:
    */routes/api.php*
 
 ```php
@@ -183,7 +183,7 @@ Route::group(['prefix' => 'users', 'middleware' => 'CORS'], function ($router) {
 ```
     
     
-## Edit and update:
+## Edit Controller for token response:
    */app/Http/Controllers/Controller.php*
 
 ```php
@@ -212,7 +212,7 @@ class Controller extends BaseController {
     php artisan make:controller UserController
 
 
-## Edit and update:
+## Edit Controller Login, Logout, Register and View profile:
    */app/Http/Controllers/UserController.php*
 
 ```php
